@@ -1,0 +1,11 @@
+source_line,column,flagged,original,set
+1211,Length,True,0.185,train
+1211,Diameter,True,0.375,train
+1217,Shucked_weight,True,0.435,test
+1258,Height,True,0.0,train
+2052,Height,True,1.13,test
+2628,Shucked_weight,True,0.495,train
+2642,Shucked_weight,True,0.2025,test
+3087,Shucked_weight,True,0.3045,test
+3997,Height,True,0.0,test
+3997,Shell_weight,True,0.3505,test
