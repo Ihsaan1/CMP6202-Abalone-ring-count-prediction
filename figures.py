@@ -1,5 +1,4 @@
-"""Draw the report figures directly from the analysis, with no manual data entry.
-
+"""
 Charts summarise the data, validation, held-out predictions and manual review.
 All quantitative inputs come from Nash et al. (1994), UCI Abalone, CC BY 4.0.
 """
