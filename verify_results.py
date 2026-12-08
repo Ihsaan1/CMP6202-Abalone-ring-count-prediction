@@ -1,5 +1,4 @@
-"""Check stored results without training a model or downloading data.
-
+"""
 Checks cover the data split, model selection and reported test results.
 The checks use direct arithmetic instead of scikit-learn's metric functions.
 """
